@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>E Residency Application</title>
+
+<style>
+:root {
+  --sky-blue: #3fa9f5;
+  --light-blue: #eaf6ff;
+  --dark-blue: #1c5fa8;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--light-blue);
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+h1 {
+  text-align: center;
+  color: var(--dark-blue);
+}
+
+section {
+  margin-top: 40px;
+}
+
+section h2 {
+  color: var(--sky-blue);
+  border-bottom: 2px solid var(--sky-blue);
+  padding-bottom: 5px;
+}
+
+.form-group {
+  margin-top: 15px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.notice-box {
+  background: #f0f8ff;
+  border-left: 5px solid var(--sky-blue);
+  padding: 15px;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.checkbox-group {
+  margin-top: 15px;
+}
+
+button {
+  width: 100%;
+  padding: 15px;
+  margin-top: 40px;
+  background: var(--sky-blue);
+  color: white;
+  border: none;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: var(--dark-blue);
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <h1>E Residency Application Form</h1>
+
+  <!-- PERSONAL INFORMATION -->
+  <section>
+    <h2>Personal Information</h2>
+    <div class="form-group">
+      <label>First Name</label>
+      <input type="text">
+    </div>
+    
+     <div class="form-group">
+      <label>Middle Name</label>
+      <input type="text">
+    </div>
+    
+ <div class="form-group">
+      <label>Last Name</label>
+      <input type="text">
+    </div>
+    
+     <div class="form-group">
+      <label>Surname at Birth/Previous Surnames</label>
+      <input type="text">
+    </div>
+    
+     <div class="form-group">
+      <label>Occupation</label>
+      <input type="text">
+    </div>
+    
+     <div class="form-group">
+      <label>Religion</label>
+      <select>
+        <option>Select</option>
+        <option>Christain</option>
+        <option>Muslim</option>
+        <option>Pegan</option>
+        <option>Tradionalist</option>
+      </select>
+    </div>
+    
+     <div class="form-group">
+      <label>Place of Birth (e.g Apatin,Serbia)</label>
+      <input type="text">
+    </div>
+    
+    <div class="form-group">
+      <label>Date of Birth</label>
+      <input type="date">
+    </div>
+    
+     <div class="form-group">
+      <label>Country/Region of Birth</label>
+      <input type="text">
+    </div>
+    
+     <div class="form-group">
+      <label>Gender</label>
+      <select>
+        <option>Select</option>
+        <option>Male</option>
+        <option>Female</option>
+      </select>
+    </div>
+    
+    <div class="form-group">
+      <label>Current Nationality</label>
+      <input type="text">
+    </div>
+    
+     <div class="form-group">
+      <label>Nationality at Birth (if different)</label>
+      <input type="text">
+    </div>
+    
+     <div class="form-group">
+      <label>Blood Group</label>
+      <input type="text">
+    </div>
+    
+    <div class="form-group">
+      <label>Marital Status</label>
+      <select>
+        <option>Select</option>
+        <option>Single</option>
+        <option>Married</option>
+        <option>Divorced</option>
+        <option>Seperated</option>
+        <option>Widower</option>
+        <option>Widow</option>
+        <option>Other</option>
+      </select>
+    </div>
+  </section>
+  
+    <!-- CONTACT INFORMATION -->
+  <section>
+    <h2>Contact Information</h2>
+    <div class="form-group">
+      <label>Email Address</label>
+      <input type="email" placeholder="youremail@email.com">
+    </div>
+    
+    <div class="form-group">
+      <label>Phone Number</label>
+      <input type="tel" placeholder="+1">
+    </div>
+    
+    <div class="form-group">
+      <label>Home Address 1</label>
+      <textarea rows="3"></textarea>
+    </div>
+    
+    <div class="form-group">
+      <label>Residential Address 2</label>
+      <textarea rows="3"></textarea>
+    </div>
+    
+    <div class="form-group">
+      <label>City</label>
+      <textarea rows="1"></textarea>
+    </div>
+    
+    <div class="form-group">
+      <label>State/Region</label>
+      <textarea rows="1"></textarea>
+    </div>
+    
+    <div class="form-group">
+      <label>Zip Code</label>
+      <textarea rows="1"></textarea>
+    </div>
+    
+    <div class="form-group">
+      <label>Country</label>
+      <textarea rows="1"></textarea>
+    </div>
+    
+  </section>
+
+  <!-- IDENTIFICATION DETAILS -->
+  <section>
+    <h2>Identification Details</h2>
+    <div class="form-group">
+      <label>Identification Type</label>
+      <select>
+        <option>Select</option>
+        <option>National ID</option>
+        <option>Birth Certificate</option>
+        <option>International Passport</option>
+        <option>Foreign Passport</option>
+        <option>Driver's License</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label>ID Number</label>
+      <input type="text">
+    </div>
+    <div class="form-group">
+      <label>Issuing Country (Which Country issued you your ID)</label>
+      <input type="text">
+    </div>
+  </section>
+
+  <!-- GENERAL QUESTIONS -->
+  <section>
+    <h2>General Questions</h2>
+    <div class="form-group">
+      <label>What is your motivation to become an e resident in verdis?</label>
+      <textarea rows="4"></textarea>
+    </div>
+    <div class="form-group">
+      <label>What do you find intresting, comfortable and satisfying about Verdis?</label>
+      <textarea rows="4"></textarea>
+    </div>
+  </section>
+
+  <!-- ADDITIONAL INFORMATION -->
+  <section>
+    <h2>Additional Information</h2>
+    <div class="form-group">
+      <label>Do you have any criminal convictions? if so, please provide information.</label>
+      <textarea rows="2"></textarea>
+    </div>
+    
+        <div class="form-group">
+      <label>Do you have any previous e resident application rejection? if so provide when and why</label>
+      <textarea rows="2"></textarea>
+    </div>
+    
+        <div class="form-group">
+      <label>Any relevant informations you would like to provide?</label>
+      <textarea rows="2"></textarea>
+    </div>
+    
+        <div class="form-group">
+      <label>Have you made any e resident applications before and it was'nt issued to you?</label>
+      <textarea rows="2"></textarea>
+      
+          <div class="form-group">
+      <label>What Tier of the e Resident are you applying for?</label>
+      <select>
+        <option>Select</option>
+        <option>e Resident Basic</option>
+        <option>e Resident Plus</option>
+        <option>e Resident Premium</option>
+      </select>
+    </div>
+    <div class="form-group">
+      
+    </div>
+    
+  </section>
+
+  <!-- PAYMENT METHOD -->
+  <section>
+    <h2>Payment Method</h2>
+    <div class="form-group">
+      <label>Preferred Payment Method</label>
+      <select>
+        <option>Select</option>
+        <option>Bank Transfer</option>
+        <option>Bitcoin</option>
+        <option>Giftcards</option>
+        <option>Ethereum</option>
+        <option>Paypal</option>
+        <option>Apple Pay</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label>Transaction Reference (if applicable)</label>
+      <input type="text"placeholder="Optional....">
+    </div>
+  </section>
+
+  <!-- NOTICE -->
+  <section>
+    <h2>Notice</h2>
+    <div class="notice-box">
+      Once you have submitted your application, it can take up to 14 days for a response on your e resident application. Due to the amount of applicants to upkeep our systems, We charge a processing fee. All Proceedures goes into the verdisian government to help build the nation. Please ensure that your application is well made. Refunds are not permitted if your application is declined.
+    </div>
+    </section>
+    
+    <section>
+    <h2>PRICE (e Resident Passport)</h2>
+    <div class="notice-box">
+       <label>• e Resident Basic Costs: €500</label>
+       <label>Processing fee: €50</label>
+       <br>
+       <label>• e Resident Plus Costs: €2,000 </label>
+       <label>Processing fee: €200</label>
+       </br>
+       <label>• e Resident Premium Costs: €10,000</label> 
+       <label>Processing fee: €300</label>
+      </div>
+      </section>
+      
+      <section>
+      <h2>DECLARATION</h2>
+      <div class="notice-box">
+      I hereby declare that the informations provided in this application is true and accurate to the best of my knowledge. I give permission for this application information to be stored in the nations database and i consent to the processing of my personal data for e residency purpose and understand that the information maybe subject to verification.
+      </div>
+    <div class="checkbox-group">
+      <input type="checkbox">
+      I agree to the terms and conditions
+      
+    </div>
+  </section>
+
+  <button type="submit">Submit Application</button>
+
+</div>
+
+</body>
+</html>

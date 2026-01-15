@@ -1,0 +1,258 @@
+/* styles.css - Modern, professional styling for Verdis clone */
+
+:root {
+  --primary: #001f3f;          /* Deep navy blue - official feel */
+  --primary-light: #007bff;    /* Vibrant blue accent */
+  --secondary: #0056b3;
+  --light-bg: #f8f9fa;
+  --dark-text: #0d1b2a;
+  --gray: #6c757d;
+  --success: #28a745;
+  --shadow: 0 10px 30px rgba(0, 31, 63, 0.12);
+  --transition: all 0.35s ease;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  line-height: 1.7;
+  color: #1f2d3d;
+  background: var(--light-bg);
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+  color: var(--primary);
+  line-height: 1.2;
+  margin-bottom: 1rem;
+}
+
+a {
+  color: var(--primary-light);
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+a:hover {
+  color: var(--primary);
+  text-decoration: underline;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+/* Header & Navigation */
+header {
+  background: linear-gradient(to right, var(--primary), var(--secondary));
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+  transition: var(--transition);
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 0;
+}
+
+.logo {
+  font-size: 1.9rem;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 2.4rem;
+  list-style: none;
+}
+
+.nav-links a {
+  color: white;
+  font-weight: 500;
+  font-size: 1.05rem;
+  transition: var(--transition);
+}
+
+.nav-links a:hover {
+  color: #a5d8ff;
+  transform: translateY(-3px);
+}
+
+.menu-toggle {
+  display: flex;
+  font-size: 2.2rem;
+  cursor: pointer;
+  color: white;
+}
+
+/* Mobile Menu */
+@media (max-width: 992px) {
+  .nav-links {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--primary);
+    flex-direction: column;
+    padding: 2.5rem 2rem;
+    gap: 2rem;
+    display: none;
+    box-shadow: 0 12px 35px rgba(0,0,0,0.35);
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .menu-toggle {
+    display: flex;
+  }
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(rgba(0, 31, 63, 0.78), rgba(0, 31, 63, 0.68)),
+              url('https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Flag_of_Verdis.svg/1200px-Flag_of_Verdis.svg.png') center/cover no-repeat;
+  color: white;
+  text-align: center;
+  padding: 14rem 2rem 9rem;
+  background-attachment: fixed;
+}
+
+.hero h1 {
+  font-size: 4.5rem;
+  margin-bottom: 1.4rem;
+  text-shadow: 0 5px 15px rgba(0,0,0,0.55);
+}
+
+.hero p {
+  font-size: 1.5rem;
+  max-width: 860px;
+  margin: 0 auto 2.5rem;
+}
+
+/* Cards & Sections */
+section {
+  padding: 7rem 0;
+}
+
+.card {
+  background: white;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  transition: var(--transition);
+  border: 1px solid rgba(0,31,63,0.1);
+}
+
+.card:hover {
+  transform: translateY(-14px);
+  box-shadow: 0 22px 55px rgba(0,31,63,0.2);
+}
+
+.card-content {
+  padding: 3rem;
+}
+
+.btn {
+  display: inline-block;
+  background: linear-gradient(135deg, var(--primary-light), var(--secondary));
+  color: white;
+  padding: 1rem 2.5rem;
+  border-radius: 50px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: var(--transition);
+  box-shadow: 0 8px 25px rgba(0,123,255,0.35);
+}
+
+.btn:hover {
+  transform: translateY(-5px) scale(1.03);
+  box-shadow: 0 14px 35px rgba(0,123,255,0.5);
+  background: linear-gradient(135deg, var(--secondary), var(--primary-light));
+}
+
+/* Grid Layout */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3rem;
+}
+
+@media (min-width: 768px) {
+  .grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (min-width: 1024px) {
+  .grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+/* Images */
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  margin: 2rem 0;
+}
+
+/* Form Enhancements */
+form label {
+  font-weight: 600;
+  color: var(--primary);
+  margin-bottom: 0.7rem;
+  display: block;
+}
+
+input, textarea, select {
+  width: 100%;
+  padding: 1.1rem;
+  border: 2px solid #dee2e6;
+  border-radius: 12px;
+  font-size: 1.05rem;
+  transition: var(--transition);
+}
+
+input:focus, textarea:focus, select:focus {
+  border-color: var(--primary-light);
+  box-shadow: 0 0 0 5px rgba(0,123,255,0.18);
+  outline: none;
+}
+
+/* Footer */
+footer {
+  background: var(--primary);
+  color: white;
+  text-align: center;
+  padding: 5rem 2rem 3rem;
+  margin-top: 7rem;
+}
+
+footer p {
+  margin: 1rem 0;
+  opacity: 0.92;
+  font-size: 0.98rem;
+}
+
+/* Page Visibility */
+.page-content {
+  display: none;
+}
+
+.page-content.active {
+  display: block;
+}

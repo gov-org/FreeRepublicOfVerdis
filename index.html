@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Free Republic of Verdis - Official Website</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  
+  <style>
+    :root {
+      --primary: #003366;
+      --primary-light: #0066cc;
+      --light: #f8f9fa;
+      --dark: #222;
+      --gray: #555;
+      --success: #28a745;
+    }
+
+    * { 
+      margin:0; padding:0; 
+      box-sizing:border-box; 
+      
+    }
+    body {
+      font-family:'Roboto',sans-serif;
+      line-height:1.6; 
+      color:var(--dark); 
+      background:var(--light); 
+      }
+      
+    header { 
+      background:var(--primary); 
+      color:white; padding:1rem; 
+      position:sticky; 
+      top:0; z-index:1000; 
+      box-shadow:0 2px 10px rgba(0,0,0,0.2);
+      }
+      
+    .container {
+      max-width:1200px; 
+      margin:0 auto; 
+      padding:0 1.5rem; 
+    }
+    
+    nav {
+      display:flex; 
+      justify-content:space-between; 
+      align-items:center; 
+      flex-wrap:wrap; 
+    }
+    
+    .logo {
+      font-size:1.6rem; 
+      font-weight:700; 
+    }
+    
+    .nav-links { 
+      display:flex; 
+      gap:1.2rem; 
+      list-style:none; 
+      flex-wrap:wrap; 
+    }
+    
+    .nav-links a {
+      color:white; 
+      text-decoration:none; 
+      font-weight:500; 
+      transition:color 0.3s;
+      }
+      
+    .nav-links a:hover { 
+      color:#a0d8ff;
+      }
+      
+    .menu-toggle {
+      display:none; 
+      font-size:1.8rem; 
+      cursor:pointer;
+      }
+      
+    main { 
+      padding:2rem 0;
+      }
+      
+    section {
+      margin-bottom: 4rem;
+      }
+      
+    h1, h2, h3 {
+      color:var(--primary); 
+      margin-bottom:1rem;
+      }
+      
+    .hero {
+      background:linear-gradient(rgba(0,51,102,0.7),rgba(0,51,102,0.7)), url('https://media.cnn.com/api/v1/images/stellar/prod/president-jackson-next-to-the-verdis-flag-on-protocll-3.jpg?c=16x9&q=w_800,c_fill') center/cover;
+      color:white; 
+      text-align: center; 
+      padding: 6rem 1rem;
+      }
+      
+    .card {
+      background:white; 
+      border-radius:8px; 
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1); 
+      padding:2rem; 
+      margin-bottom: 2rem;
+      }
+      
+    .grid {
+      display:grid; 
+      grid-template-columns:1fr; 
+      gap:2rem; 
+    }
+    
+    @media (min-width:768px) {.grid {
+      grid-template-columns:repeat(2,1fr);
+      } }
+      
+    .btn {
+      display:inline-block; 
+      background:var(--primary-light); 
+      color:white; 
+      padding:0.8rem 1.6rem; 
+      border-radius:6px; 
+      text-decoration:none; 
+      font-weight:500; 
+      transition:background 0.3s;
+      }
+      
+    .btn:hover {
+      background:var(--primary);
+      }
+      
+    footer {
+      background:var(--primary); 
+      color:white; 
+      text-align: center; 
+      padding: 2rem 1rem; 
+      margin-top: 3rem;
+      }
+
+    .page-content {
+      display:none;
+      }
+      
+    .page-content.active {
+      display:block; 
+    }
+
+    /* Form Styles */
+    form {
+      max-width:700px; 
+      margin:0 auto;
+      }
+      
+    label {
+      display:block; 
+      margin:1rem 0 0.4rem;
+      font-weight:500; 
+      color:var(--primary); 
+      }
+      
+    input, select, textarea {
+      width:100%; 
+      padding:0.8rem; 
+      border:1px solid #ccc; 
+      border-radius:6px; 
+      font-size:1rem;
+      }
+      
+    input:focus, select:focus, textarea:focus {
+      border-color:var(--primary-light); 
+      outline: none;
+      }
+      
+    .form-group {
+      margin-bottom:1.2rem;
+      }
+      
+    .radio-group {
+      display:flex;
+      gap:2rem;
+      flex-wrap: wrap;
+      margin:0.5rem 0;
+      }
+      
+    .checkbox { 
+      display:flex;
+      align-items:center; 
+      gap:0.8rem;
+      }
+      
+    .file-upload {
+      padding:0.5rem;
+      background:#f0f0f0; 
+      border-radius:6px;
+      }
+      
+    .disclaimer {
+      background:#fff3cd; 
+      border:1px solid #ffeeba;
+      padding:1rem; 
+      border-radius:6px;
+      margin:1.5rem 0; 
+      font-size:0.95rem;
+      }
+      
+    #form-message { 
+      margin-top:1.5rem; 
+      padding:1rem; 
+      border-radius:6px;
+      display:none;
+      }
+      
+    #form-message.success { 
+      background:#d4edda;
+      color:#155724; 
+      display:block;
+      }
+
+    img {
+      max-width:100%; 
+      height:auto; 
+      border-radius:8px;
+      margin:1rem 0;
+      }
+
+    @media (max-width:768px) {
+      .nav-links {
+        position:absolute; top:100%;
+        left:0;
+        right:0;
+        background:var(--primary);
+        flex-direction:column; 
+        padding:1rem;
+        display:none; 
+        gap:1rem; }
+        
+      .nav-links.active {
+        display:flex;
+        }
+        
+      .menu-toggle {
+        display:block;
+        }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <nav>
+        <div class="logo">Free Republic of Verdis</div>
+        <ul class="nav-links">
+          <li><a href="index.html" data-page="home">Home</a></li>
+          <li><a href="partners.html" data-page="partners">Partners</a></li>
+          <li><a href="composition.html" data-page="composition">Composition</a></li>
+          <li><a href="eapplyportal.html" data-page="e-resident application">e-Resident Application</a></li>
+          <li><a href="citizenship.html" data-page="citizenship">Citizenship</a></li>
+
+          <li><a href="investverdis.html" data-page="investinverdis">Invest In Verdis</a></li>
+          <li><a href="basiclaw.html" data-page="basiclaw">Basic Law</a></li>
+          <li><a href="inhabitverdis.html" data-page="inhabitverdis">Inhabit Verdis</a></li>
+        </ul>
+        <div class="menu-toggle">&#9776;</div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- HOME -->
+    <div id="home" class="page-content active">
+      <section class="hero">
+        <h1>Welcome to the Free Republic of Verdis</h1>
+        <p>A small country in Southeast Europe dedicated to democratic values, reconciliation of ethnic groups, modernisation, the environment, and many more goals.</p>
+      </section>
+
+      <section>
+        <h2>#StandWithVerdis</h2>
+        <div class="card">
+          <p>On Thursday, October 12th 2023, Croatian authorities violated international law by entering the territory of the Free Republic of Verdis</p>
+          <a href="standwithverdis.html" data-page="standwithverdis" class="btn">Learn more</a>
+        </div>
+      </section>
+
+      <section>
+        <h2>What is Verdis?</h2>
+        <div class="card">
+          <p>The Free Republic of Verdis is a small country in Southeast Europe, between Croatia and Serbia, along the Danube river. Verdis was proclaimed on the 30th May 2019.</p>
+          <p>The official languages are English, Croatian and Serbian, and the country is currently running under a provisional government while it develops.</p>
+          <ul>
+            <li><strong>Verdis is environmentally conscious</strong><br>Verdis aims to be an environmentally sustainable country encompassing a wide range of initiatives and objectives aimed at minimising its ecological footprint while promoting responsible and sustainable practices.</li>
+            <li><strong>Everyone has a voice in Verdis</strong><br>Everyone in Verdis has a voice, free from government oppression. Our laws are written to protect our citizens and their fundamental human rights. In Verdis, everyone is seen as equal regardless of religion, nationality, ethnicity, etc.</li>
+            <li><strong>Verdis is working to reconcile ethnic groups</strong><br>Verdis is working to foster reconciliation between ethnic groups aiming to heal historical divisions and promote inclusive society.</li>
+            <li><strong>Verdis is aiming for recognition</strong><br>The Verdisian Government wants the Free Republic of Verdis to be recognised as an independent sovereign state by the rest of the international community.</li>
+          </ul>
+          <a href="about.html" data-page="about" class="btn">Learn more</a>
+        </div>
+      </section>
+
+      <section>
+        <h2>Status in nationbuilding</h2>
+        <div class="card">
+          <p>Every day, the country is making significant progress in development. This ranges from progress in working towards recognition from UN member states and becoming more involved in the international community, to assisting with humanitarian aid, and development on the land itself.</p>
+          <p>Unfortunately, as a result of the actions committed by Croatian authorities on the 12 October 2023 which were a clear violation of international law, some development has been slowed.</p>
+          <p>The Verdisian Government is actively working to address and handle this situation through diplomacy, legal means, and communication with the international community, however, it will take time. The Verdisian Government is focused on building friendly relations with its neighbours as an important step in nationbuilding.</p>
+          <p>Verdis is actively working with its representatives and partners to spread awareness of the situation and get Croatian authorities to respect Verdis’ territorial integrity and right to land under international law.</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>#StandWithVerdis</h2>
+        <div class="card">
+          <a href="standwithverdis.html" data-page="standwithverdis" class="btn">Stand with Verdis</a>
+        </div>
+      </section>
+
+      <section>
+        <h2>How can I get involved?</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>Citizenship</h3>
+            <p>An easy way to contribute to Verdis and obtain citizenship is to start off as an e-resident and begin the ‘citizenship through e-residency’ pathway.</p>
+            <a href="citizenship.html" data-page="citizenship" class="btn">About Citizenship</a>
+            <a href="eresidence.html" data-page="eresidency" class="btn">About e-Residency</a>
+          </div>
+          <div class="card">
+            <h3>Donate</h3>
+            <p>As an independent sovereign state, Verdis requires funding to upkeep systems and governance of the country.</p>
+            <a href="donate.html" data-page="donate" class="btn">Donate</a>
+          </div>
+          <div class="card">
+            <h3>Events</h3>
+            <p>Show your support by joining us at public events like protests dedicated to awareness about the illegal blockade of Verdis by Croatian authorities.</p>
+            <a href="standwithverdis.html" data-page="standwithverdis" class="btn">Stand with Verdis</a>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Why should I get involved?</h2>
+        <div class="card">
+          <p>Developing a newly formed country isn’t easy, and Verdis needs as much support and contribution as possible in order to be able to achieve our goals in nation-building. Verdis is portrayed positively in media all around the world, especially for the country’s ethics and ambitions. We need your help and support to keep Verdis moving forwards, whether thats by donating, attending events, or offering to help us with your skillset.</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>Latest News</h2>
+        <div class="card">
+          <a href="index.html" data-page="news" class="btn">More News</a>
+          <ul>
+            <li><a href="index.html" data-page="news-article-example"></a>
+              <strong>Statement by the President condemning extreme groups desecrating the Verdisian flag</strong> (January 10, 2026): Recent footage has emerged of some extreme groups and people vandalising and destroying the Verdisian national flag. Verdis’ Government heavily condemns …</li>
+            <li><strong>e-Residency program surpasses 2,000 members!</strong> (January 3, 2026): Today, Verdis’ e-Residency program surpassed over 2,000 members, many of whom are working towards citizenship through e-Residency. Over the past few …</li>
+            <li><strong>New Year Statement from the President</strong> (January 1, 2026): On behalf of the Verdisian Government, I would like to wish everyone a Happy New Year! 2025 has been an intensely positive, …</li>
+            <li><strong>Merry Christmas!</strong> (December 25, 2025): On behalf of the Verdisian Government, we wish a Merry Christmas to all who celebrate it! Verdisian Government</li>
+            <li><strong>Update on the illegal blockade of Verdis</strong> (December 8, 2025): Today, President Jackson, and a number of other Verdisian officials travelled to Verdis’ waters today to show our commitment to getting …</li>
+            <li><strong>Meet the President in Belgrade on the 9th of December</strong> (November 23, 2025): We will be hosting a meet-up in Belgrade, Serbia on the 9th of December. President Jackson and other Verdisian citizens and …</li>
+            <li><strong>Next generation passports officially released</strong> (November 5, 2025): We are proud to announce that we have released the next generation of Verdisian passports. These passports have much stronger security …</li>
+            <li><strong>e-Residency program surpasses 1,000 members</strong> (October 25, 2025): Today, Verdis’ e-Residency program surpassed over 1,000 active members, including both Basic and Plus plan users. e-Residency has significantly grown in …</li>
+            <li><strong>Statement on the 2nd year anniversary since Croatia’s illegal invasion of Verdis</strong> (October 12, 2025): FOR IMMEDIATE RELEASE 2 years ago today, Verdis was illegally invaded by Croatian authorities, who detained citizens and residents, before forcing …</li>
+            <li><strong>Verdis in the media</strong> (September 16, 2025): Over the past couple of months, Verdis has received extensive media coverage on large news outlets such as NBC, The Guardian, …</li>
+            <li><strong>Statement condemning violent actions committed today by Croatian authorities</strong> (September 5, 2025): FOR IMMEDIATE RELEASE Today, the Foreign Minister of Verdis and a group of journalists for a Serbian magazine were chased from …</li>
+            <li><strong>Date confirmed for upcoming protest in London</strong> (August 21, 2025): As we begin to approach the 2 year anniversary since Verdis was illegally invaded by Croatian authorities, we will be holding …</li>
+            <li><strong>Upcoming protest in London date soon to be announced</strong> (August 19, 2025): As we begin to approach the 2 year anniversary since Verdis was illegally invaded by Croatian authorities, we are planning to …</li>
+            <li><strong>Statement on recent international media attention</strong> (August 8, 2025): Over the past week, the Free Republic of Verdis has been featured in many major news outlets including The Economic Times, …</li>
+            <li><strong>Statement on crypto investments into Verdis</strong> (August 3, 2025): Today, the crypto community raised over $37,000 USD towards Verdis’ development through an unaffiliated coin known as $VERDIS. The creator of …</li>
+            <li><strong>Successful interview with Danas</strong> (July 13, 2025): On the 9th July, the President, Foreign Minister, and another official were interviewed by Jelena Diković at the Danas office in …</li>
+          </ul>
+          
+          
+        </div>
+      </section>
+    </div>
+
+
+    
+          

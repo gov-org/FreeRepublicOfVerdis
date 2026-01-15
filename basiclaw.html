@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Basic Laws | Government of Verdis</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Inter", "Segoe UI", Arial, sans-serif;
+      background: #f3f7fb;
+      color: #1f2937;
+    }
+
+    /* Header */
+    header {
+      background: linear-gradient(90deg, #0b5ed7, #0a58ca);
+      color: #ffffff;
+      padding: 18px 40px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 24px;
+      font-weight: 600;
+    }
+
+    nav {
+      margin-top: 8px;
+    }
+
+    nav a {
+      color: #eaf1ff;
+      text-decoration: none;
+      margin-right: 22px;
+      font-size: 15px;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* Layout */
+    .wrapper {
+      max-width: 1250px;
+      margin: 40px auto;
+      padding: 0 20px;
+      display: grid;
+      grid-template-columns: 280px 1fr;
+      gap: 30px;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      background: #ffffff;
+      border-radius: 8px;
+      padding: 22px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.05);
+    }
+
+    .sidebar h3 {
+      margin-top: 0;
+      font-size: 18px;
+      color: #0b5ed7;
+      border-bottom: 1px solid #e5e7eb;
+      padding-bottom: 10px;
+    }
+
+    .sidebar ul {
+      list-style: none;
+      padding: 0;
+      margin-top: 16px;
+    }
+
+    .sidebar li {
+      margin-bottom: 14px;
+    }
+
+    .sidebar a {
+      text-decoration: none;
+      color: #374151;
+      font-size: 14.5px;
+    }
+
+    .sidebar a:hover {
+      color: #0b5ed7;
+    }
+
+    /* Content */
+    .content {
+      background: #ffffff;
+      padding: 35px;
+      border-radius: 8px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.05);
+    }
+
+    .content h2 {
+      margin-top: 0;
+      color: #0b5ed7;
+      font-size: 26px;
+    }
+
+    .intro {
+      font-size: 15.5px;
+      line-height: 1.7;
+      margin-bottom: 35px;
+      color: #374151;
+    }
+
+    .article {
+      margin-bottom: 32px;
+    }
+
+    .article h3 {
+      color: #0b5ed7;
+      margin-bottom: 8px;
+      font-size: 18px;
+    }
+
+    .article p {
+      font-size: 15px;
+      line-height: 1.75;
+      color: #374151;
+    }
+
+    /* Footer */
+    footer {
+      background: #0b5ed7;
+      color: #eaf1ff;
+      text-align: center;
+      padding: 16px;
+      margin-top: 50px;
+      font-size: 14px;
+    }
+    
+      :root {
+      --primary: #003366;
+      --primary-light: #0066cc;
+      --light: #f8f9fa;
+      --dark: #222;
+      --gray: #555;
+      --success: #28a745;
+    }
+
+    * { 
+      margin:0; padding:0; 
+      box-sizing:border-box; 
+      
+    }
+    body {
+      font-family:'Roboto',sans-serif;
+      line-height:1.6; 
+      color:var(--dark); 
+      background:var(--light); 
+      }
+      
+    header { 
+      background:var(--primary); 
+      color:white; padding:1rem; 
+      position:sticky; 
+      top:0; z-index:1000; 
+      box-shadow:0 2px 10px rgba(0,0,0,0.2);
+      }
+      
+    .container {
+      max-width:1200px; 
+      margin:0 auto; 
+      padding:0 1.5rem; 
+    }
+    
+    nav {
+      display:flex; 
+      justify-content:space-between; 
+      align-items:center; 
+      flex-wrap:wrap; 
+    }
+    
+    .logo {
+      font-size:1.6rem; 
+      font-weight:700; 
+    }
+    
+    .nav-links { 
+      display:flex; 
+      gap:1.2rem; 
+      list-style:none; 
+      flex-wrap:wrap; 
+    }
+    
+    .nav-links a {
+      color:white; 
+      text-decoration:none; 
+      font-weight:500; 
+      transition:color 0.3s;
+      }
+      
+    .nav-links a:hover { 
+      color:#a0d8ff;
+      }
+      
+    .menu-toggle {
+      display:none; 
+      font-size:1.8rem; 
+      cursor:pointer;
+      }
+      
+    main { 
+      padding:2rem 0;
+      }
+      
+    section {
+      margin-bottom: 4rem;
+      }
+      
+    h1, h2, h3 {
+      color:var(--primary); 
+      margin-bottom:1rem;
+      }
+      
+    .hero {
+      background:linear-gradient(rgba(0,51,102,0.7),rgba(0,51,102,0.7)), url('https://media.cnn.com/api/v1/images/stellar/prod/president-jackson-next-to-the-verdis-flag-on-protocll-3.jpg?c=16x9&q=w_800,c_fill') center/cover;
+      color:white; 
+      text-align: center; 
+      padding: 6rem 1rem;
+      }
+      
+    .card {
+      background:white; 
+      border-radius:8px; 
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1); 
+      padding:2rem; 
+      margin-bottom: 2rem;
+      }
+      
+    .grid {
+      display:grid; 
+      grid-template-columns:1fr; 
+      gap:2rem; 
+    }
+    
+    @media (min-width:768px) {.grid {
+      grid-template-columns:repeat(2,1fr);
+      } }
+      
+    .btn {
+      display:inline-block; 
+      background:var(--primary-light); 
+      color:white; 
+      padding:0.8rem 1.6rem; 
+      border-radius:6px; 
+      text-decoration:none; 
+      font-weight:500; 
+      transition:background 0.3s;
+      }
+      
+    .btn:hover {
+      background:var(--primary);
+      }
+      
+    footer {
+      background:var(--primary); 
+      color:white; 
+      text-align: center; 
+      padding: 2rem 1rem; 
+      margin-top: 3rem;
+      }
+
+    .page-content {
+      display:none;
+      }
+      
+    .page-content.active {
+      display:block; 
+    }
+
+    /* Form Styles */
+    form {
+      max-width:700px; 
+      margin:0 auto;
+      }
+      
+    label {
+      display:block; 
+      margin:1rem 0 0.4rem;
+      font-weight:500; 
+      color:var(--primary); 
+      }
+      
+    input, select, textarea {
+      width:100%; 
+      padding:0.8rem; 
+      border:1px solid #ccc; 
+      border-radius:6px; 
+      font-size:1rem;
+      }
+      
+    input:focus, select:focus, textarea:focus {
+      border-color:var(--primary-light); 
+      outline: none;
+      }
+      
+    .form-group {
+      margin-bottom:1.2rem;
+      }
+      
+    .radio-group {
+      display:flex;
+      gap:2rem;
+      flex-wrap: wrap;
+      margin:0.5rem 0;
+      }
+      
+    .checkbox { 
+      display:flex;
+      align-items:center; 
+      gap:0.8rem;
+      }
+      
+    .file-upload {
+      padding:0.5rem;
+      background:#f0f0f0; 
+      border-radius:6px;
+      }
+      
+    .disclaimer {
+      background:#fff3cd; 
+      border:1px solid #ffeeba;
+      padding:1rem; 
+      border-radius:6px;
+      margin:1.5rem 0; 
+      font-size:0.95rem;
+      }
+      
+    #form-message { 
+      margin-top:1.5rem; 
+      padding:1rem; 
+      border-radius:6px;
+      display:none;
+      }
+      
+    #form-message.success { 
+      background:#d4edda;
+      color:#155724; 
+      display:block;
+      }
+
+    img {
+      max-width:100%; 
+      height:auto; 
+      border-radius:8px;
+      margin:1rem 0;
+      }
+
+    @media (max-width:768px) {
+      .nav-links {
+        position:absolute; top:100%;
+        left:0;
+        right:0;
+        background:var(--primary);
+        flex-direction:column; 
+        padding:1rem;
+        display:none; 
+        gap:1rem; }
+        
+      .nav-links.active {
+        display:flex;
+        }
+        
+      .menu-toggle {
+        display:block;
+        }
+    }
+    
+  </style>
+</head>
+<body>
+
+<header>
+    <div class="container">
+      <nav>
+        <div class="logo">Free Republic of Verdis</div>
+        <ul class="nav-links">
+          <li><a href="index.html" data-page="home">Home</a></li>
+          <li><a href="partners.html" data-page="partners">Partners</a></li>
+          <li><a href="composition.html" data-page="composition">Composition</a></li>
+          <li><a href="eapplyportal.html" data-page="e-resident application">e-Resident Application</a></li>
+          <li><a href="citizenship.html" data-page="citizenship">Citizenship</a></li>
+
+          <li><a href="investverdis.html" data-page="investinverdis">Invest In Verdis</a></li>
+          
+          <li><a href="basiclaw.html" data-page="basiclaw">Basic Law</a></li>
+          <li><a href="inhabitverdis.html" data-page="inhabitverdis">Inhabit Verdis</a></li>
+        </ul>
+        <div class="menu-toggle">&#9776;</div>
+      </nav>
+    </div>
+  </header>
+  
+<section class="wrapper">
+
+  <aside class="sidebar">
+    <h3>Legal Framework</h3>
+    <ul>
+      <li><a href="#article1">National Sovereignty</a></li>
+      <li><a href="#article2">Citizenship & Status</a></li>
+      <li><a href="#article3">Rights & Liberties</a></li>
+      <li><a href="#article4">State Institutions</a></li>
+      <li><a href="#article5">Judicial Authority</a></li>
+      <li><a href="#article6">Amendments</a></li>
+    </ul>
+  </aside>
+
+  <main class="content">
+    <h2>Basic Laws of Verdis</h2>
+
+    <p class="intro">
+      The Basic Laws of Verdis constitute the supreme legal foundation of the state.
+      They define the principles of governance, citizenship, rights, and the
+      organization of public authority. All legislation and administrative action
+      shall conform to these provisions.
+    </p>
+
+    <div class="article" id="article1">
+      <h3>Article I — National Sovereignty</h3>
+      <p>
+        Verdis is an independent and sovereign state. Authority is derived from the
+        people and exercised through constitutional institutions in accordance with
+        the rule of law and democratic principles.
+      </p>
+    </div>
+
+    <div class="article" id="article2">
+      <h3>Article II — Citizenship and Legal Status</h3>
+      <p>
+        Citizenship of Verdis may be acquired by birth, descent, registration,
+        naturalization, or approved national programs. Citizens and lawful residents
+        are subject to the rights and obligations established by law.
+      </p>
+    </div>
+
+    <div class="article" id="article3">
+      <h3>Article III — Fundamental Rights and Liberties</h3>
+      <p>
+        The state guarantees fundamental rights, including equality before the law,
+        freedom of expression, personal security, and protection of property, subject
+        only to limitations prescribed by law in a democratic society.
+      </p>
+    </div>
+
+    <div class="article" id="article4">
+      <h3>Article IV — Structure of Government</h3>
+      <p>
+        Government authority is exercised through executive, legislative, and
+        judicial branches. Each branch operates independently while maintaining
+        checks and balances to ensure accountability and transparency.
+      </p>
+    </div>
+
+    <div class="article" id="article5">
+      <h3>Article V — Judicial Authority</h3>
+      <p>
+        Justice is administered by independent courts. Judicial decisions are based
+        solely on the law and are binding on all individuals and institutions.
+      </p>
+    </div>
+
+    <div class="article" id="article6">
+      <h3>Article VI — Amendment of Basic Laws</h3>
+      <p>
+        Amendments to the Basic Laws require a qualified legislative majority and
+        shall enter into force only after formal promulgation in accordance with
+        constitutional procedures.
+      </p>
+    </div>
+
+  </main>
+</section>
+
+<footer>
+  © 2026 Government of Verdis · Official Legal Information Portal
+</footer>
+
+</body>
+</html>

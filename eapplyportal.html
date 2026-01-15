@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>e-Resident Application – Ministry of Foreign Affairs of the Free Republic of Verdis</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background: #fff;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 30px 20px;
+    }
+    header {
+      text-align: center;
+      padding: 1px 0;
+      background: #3333;
+      border-bottom: 1px solid #ddd;
+      margin-bottom: 30px;
+    }
+    h1 {
+      color: #1a3c5e;
+      margin: 0.4em 0;
+      font-size: 2.4rem;
+    }
+    h2 {
+      color: #2c7be5;
+      font-size: 1.9rem;
+      margin-top: 2em;
+      border-bottom: 1px solid #eee;
+      padding-bottom: 0.4em;
+    }
+    p {
+      margin: 1em 0;
+    }
+    .notice {
+      background: #f8f9fa;
+      border-left: 4px solid #2c7be5;
+      padding: 15px;
+      margin: 20px 0;
+      font-size: 0.95rem;
+    }
+    .plan-section {
+      background: #f8fcff;
+      border: 1px solid #e0f0ff;
+      border-radius: 8px;
+      padding: 25px;
+      margin: 30px 0;
+    }
+    .btn {
+      display: inline-block;
+      background: #2c7be5;
+      color: white;
+      padding: 12px 24px;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: 600;
+      margin: 10px 8px 10px 0;
+      transition: background 0.2s;
+    }
+    .btn:hover {
+      background: #1a5bb5;
+    }
+    .btn-crypto {
+      background: #00c4b4;
+    }
+    .btn-crypto:hover {
+      background: #009b8f;
+    }
+    ul {
+      padding-left: 1.8em;
+      margin: 1em 0;
+    }
+    footer {
+      margin-top: 60px;
+      padding-top: 20px;
+      border-top: 1px solid #eee;
+      font-size: 0.9rem;
+      color: #666;
+      text-align: center;
+    }
+    a {
+      color: #2c7be5;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    
+      :root {
+      --primary: #003366;
+      --primary-light: #0066cc;
+      --light: #f8f9fa;
+      --dark: #222;
+      --gray: #555;
+      --success: #28a745;
+    }
+
+    * { 
+      margin:0; padding:0; 
+      box-sizing:border-box; 
+      
+    }
+    body {
+      font-family:'Roboto',sans-serif;
+      line-height:1.6; 
+      color:var(--dark); 
+      background:var(--light); 
+      }
+      
+    header { 
+      background:var(--primary); 
+      color:white; padding:1rem; 
+      position:sticky; 
+      top:0; z-index:1000; 
+      box-shadow:0 2px 10px rgba(0,0,0,0.2);
+      }
+      
+    .container {
+      max-width:1200px; 
+      margin:0 auto; 
+      padding:0 1.5rem; 
+    }
+    
+    nav {
+      display:flex; 
+      justify-content:space-between; 
+      align-items:center; 
+      flex-wrap:wrap; 
+    }
+    
+    .logo {
+      font-size:1.6rem; 
+      font-weight:700; 
+    }
+    
+    .nav-links { 
+      display:flex; 
+      gap:1.2rem; 
+      list-style:none; 
+      flex-wrap:wrap; 
+    }
+    
+    .nav-links a {
+      color:white; 
+      text-decoration:none; 
+      font-weight:500; 
+      transition:color 0.3s;
+      }
+      
+    .nav-links a:hover { 
+      color:#a0d8ff;
+      }
+      
+    .menu-toggle {
+      display:none; 
+      font-size:1.8rem; 
+      cursor:pointer;
+      }
+      
+    main { 
+      padding:2rem 0;
+      }
+      
+    section {
+      margin-bottom: 4rem;
+      }
+      
+    h1, h2, h3 {
+      color:var(--primary); 
+      margin-bottom:1rem;
+      }
+      
+    .hero {
+      background:linear-gradient(rgba(0,51,102,0.7),rgba(0,51,102,0.7)), url('https://media.cnn.com/api/v1/images/stellar/prod/president-jackson-next-to-the-verdis-flag-on-protocll-3.jpg?c=16x9&q=w_800,c_fill') center/cover;
+      color:white; 
+      text-align: center; 
+      padding: 6rem 1rem;
+      }
+      
+    .card {
+      background:white; 
+      border-radius:8px; 
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1); 
+      padding:2rem; 
+      margin-bottom: 2rem;
+      }
+      
+    .grid {
+      display:grid; 
+      grid-template-columns:1fr; 
+      gap:2rem; 
+    }
+    
+    @media (min-width:768px) {.grid {
+      grid-template-columns:repeat(2,1fr);
+      } }
+      
+    .btn {
+      display:inline-block; 
+      background:var(--primary-light); 
+      color:white; 
+      padding:0.8rem 1.6rem; 
+      border-radius:6px; 
+      text-decoration:none; 
+      font-weight:500; 
+      transition:background 0.3s;
+      }
+      
+    .btn:hover {
+      background:var(--primary);
+      }
+      
+    footer {
+      background:var(--primary); 
+      color:white; 
+      text-align: center; 
+      padding: 2rem 1rem; 
+      margin-top: 3rem;
+      }
+
+    .page-content {
+      display:none;
+      }
+      
+    .page-content.active {
+      display:block; 
+    }
+
+    /* Form Styles */
+    form {
+      max-width:700px; 
+      margin:0 auto;
+      }
+      
+    label {
+      display:block; 
+      margin:1rem 0 0.4rem;
+      font-weight:500; 
+      color:var(--primary); 
+      }
+      
+    input, select, textarea {
+      width:100%; 
+      padding:0.8rem; 
+      border:1px solid #ccc; 
+      border-radius:6px; 
+      font-size:1rem;
+      }
+      
+    input:focus, select:focus, textarea:focus {
+      border-color:var(--primary-light); 
+      outline: none;
+      }
+      
+    .form-group {
+      margin-bottom:1.2rem;
+      }
+      
+    .radio-group {
+      display:flex;
+      gap:2rem;
+      flex-wrap: wrap;
+      margin:0.5rem 0;
+      }
+      
+    .checkbox { 
+      display:flex;
+      align-items:center; 
+      gap:0.8rem;
+      }
+      
+    .file-upload {
+      padding:0.5rem;
+      background:#f0f0f0; 
+      border-radius:6px;
+      }
+      
+    .disclaimer {
+      background:#fff3cd; 
+      border:1px solid #ffeeba;
+      padding:1rem; 
+      border-radius:6px;
+      margin:1.5rem 0; 
+      font-size:0.95rem;
+      }
+      
+    #form-message { 
+      margin-top:1.5rem; 
+      padding:1rem; 
+      border-radius:6px;
+      display:none;
+      }
+      
+    #form-message.success { 
+      background:#d4edda;
+      color:#155724; 
+      display:block;
+      }
+
+    img {
+      max-width:100%; 
+      height:auto; 
+      border-radius:8px;
+      margin:1rem 0;
+      }
+
+    @media (max-width:768px) {
+      .nav-links {
+        position:absolute; top:100%;
+        left:0;
+        right:0;
+        background:var(--primary);
+        flex-direction:column; 
+        padding:1rem;
+        display:none; 
+        gap:1rem; }
+        
+      .nav-links.active {
+        display:flex;
+        }
+        
+      .menu-toggle {
+        display:block;
+        }
+    }
+    
+  </style>
+</head>
+<body>
+
+<header>
+    <div class="container">
+      <nav>
+        <div class="logo">Free Republic of Verdis</div>
+        <ul class="nav-links">
+          <li><a href="index.html" data-page="home">Home</a></li>
+          <li><a href="partners.html" data-page="partners">Partners</a></li>
+          <li><a href="composition.html" data-page="composition">Composition</a></li>
+          <li><a href="eapplyportal.html" data-page="e-resident application">e-Resident Application</a></li>
+          <li><a href="citizenship.html" data-page="citizenship">Citizenship</a></li>
+        
+          <li><a href="investverdis.html" data-page="investinverdis">Invest In Verdis</a></li>
+          
+          <li><a href="basiclaw.html" data-page="basiclaw">Basic Law</a></li>
+
+          <li><a href="inhabitverdis.html" data-page="inhabitverdis">Inhabit Verdis</a></li>
+        </ul>
+        <div class="menu-toggle">&#9776;</div>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container">
+
+    
+
+    
+
+    <h2>E-RESIDENT APPLICATION PORTAL</h2>
+
+    <p> <h4>All Verdisian Government websites use the gov.vs.land, verdisgov.org and verdisgov.github.io domains.</h4></p>
+
+    <div class="plan-section">
+      <h2>e-Resident Basic</h2>
+      <p>Begin the process for your e-Resident application. click ‘apply’ to proceed.</p>
+      <p>
+        <a href="eapplyforum.html" class="btn">Apply For e-Resident Basic</a>
+        
+      </p>
+    </div>
+
+    <div class="plan-section">
+      <h2>e-Resident Plus</h2>
+      <p>Begin the process for your e-Resident application. click ‘apply’ to proceed.</p>
+      <p>
+        <a href="eapplyforum.html" class="btn">Apply For e-Resident Plus</a>
+
+      </p>
+    </div>
+    
+        <div class="plan-section">
+      <h2>e-Resident Premium</h2>
+      <p>Begin the process for your e-Resident application. click ‘apply’ to proceed.</p>
+      <p>
+        <a href="eapplyforum.html" class="btn">Apply For e-Resident Premium</a>
+      </p>
+    </div>
+
+    <h2>About e-Residency</h2>
+    <p>Verdis offers e-Residency, a service that provides the ability for you to easily register and manage a business, begin your pathway to citizenship, interact with a community of incoming citizens and business owners, receive an e-Resident card allowing you to attend specific Verdisian events online and in-person for free, and many other features.</p>
+    <p>As Verdis is a young and newly founded country, your proposals, businesses and contributions can bring forward many potentials as the country continues to progress and grow.</p>
+    <p>If you are a citizen, you are also automatically an e-Resident and can register on the e-Resident portal.</p>
+    <p><a href="https://verdisgov.org/services/e-residency/">Read More</a> | <a href="mailto:freerepublicofverdis.gov.org@gmail.com">e-Resident Center For Enquiries</a></p>
+
+    <h2>Considerations</h2>
+    <p>Considerations to know about when applying for e-Residency.</p>
+    <p><a href="#considerations">Read More</a></p>
+
+    <h2>What is e-Residency?</h2>
+    <p>Verdis offers e-Residency, a service that provides the ability for you to easily register and manage a business, begin your pathway to citizenship, interact with a community of incoming citizens and business owners, receive an e-Resident card allowing you to attend specific Verdisian events online and in-person for free, and many other features. As Verdis is a young and newly founded country, your proposals, businesses and contributions can bring forward many potentials as the country continues to progress and grow. If you are a citizen, you are also automatically an e-Resident and can register on the e-Resident portal.</p>
+
+    <h2>Accepted payments</h2>
+    <p>Verdis’ e-Residency program accepts all major payment processing networks, including numerous cryptocurrencies such as $SOL and $VERDIS</p>
+
+    <h2 id="considerations">Considerations when applying</h2>
+    <div class="notice">
+      <p><strong>Background checks:</strong> All applicants for Verdisian e-Residency will undergo background checks conducted by the Verdisian Ministry of Foreign Affairs. The Ministry of Foreign Affairs manages the entirety of the application process to make sure that e-Residency is being applied for by a verified person with good intentions. You will be asked a number of security questions and be required to show a valid form of ID and proof of address before going forwards.</p>
+      
+      <p><strong>Travel:</strong> e-Residency status does not allow you to enter any foreign country, including Verdis.</p>
+      
+      <p><strong>Transparency:</strong> In Verdis, a large amount of information about Verdisian companies is publicly available including the company name, registry number, legal address, contact details, names and surnames of representatives of the company, annual reports, paid taxes, taxable turnover and the number of employees in your company. This information being available, like many other countries, helps Verdis have a transparent and trusted online business environment.</p>
+      
+      <p><strong>Tax and Laws:</strong> Many laws are expected to change over the next few years which includes changes in our laws surrounding tax. When these changes are announced, they will not come into action until at least 4 months after the announcement.</p>
+    </div>
+
+    <footer>
+      <p>This is an official website for everyone willing to be a citizen of verdis.</p>
+      <p>Official Email: <a href="mailto:freerepublicofverdis.gov.org@gmail.com" target="_blank">freerepublicofverdis.gov.org@gmail.com</a></p>
+    </footer>
+
+  </div>
+
+</body>
+</html>

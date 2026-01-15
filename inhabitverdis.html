@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Inhabit Verdis - Free Republic of Verdis</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      line-height: 1.6;
+      max-width: 1600px;
+      margin: 0px auto;
+      padding: 0 0px;
+      color: #222;
+      background: #fff;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 2em;
+      border-bottom: 1px solid #eaecef;
+      padding-bottom: 0.3em;
+    }
+    h1 { font-size: 2.5em; }
+    h2 { font-size: 2em; }
+    h3 { font-size: 1.5em; }
+    h4, h5, h6 { font-size: 1.2em; }
+    a {
+      color: #0366d6;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    ul {
+      padding-left: 1.5em;
+      margin: 1em 0;
+    }
+    strong, b {
+      font-weight: bold;
+    }
+    hr {
+      border: 0;
+      border-top: 1px solid #ddd;
+      margin: 3em 0;
+    }
+    
+      :root {
+      --primary: #003366;
+      --primary-light: #0066cc;
+      --light: #f8f9fa;
+      --dark: #222;
+      --gray: #555;
+      --success: #28a745;
+    }
+
+    * { 
+      margin:0; padding:0; 
+      box-sizing:border-box; 
+      
+    }
+    body {
+      font-family:'Roboto',sans-serif;
+      line-height:1.6; 
+      color:var(--dark); 
+      background:var(--light); 
+      }
+      
+    header { 
+      background:var(--primary); 
+      color:white; padding:1rem; 
+      position:sticky; 
+      top:0; z-index:1000; 
+      box-shadow:0 2px 10px rgba(0,0,0,0.2);
+      }
+      
+    .container {
+      max-width:1200px; 
+      margin:0 auto; 
+      padding:0 1.5rem; 
+    }
+    
+    nav {
+      display:flex; 
+      justify-content:space-between; 
+      align-items:center; 
+      flex-wrap:wrap; 
+    }
+    
+    .logo {
+      font-size:1.6rem; 
+      font-weight:700; 
+    }
+    
+    .nav-links { 
+      display:flex; 
+      gap:1.2rem; 
+      list-style:none; 
+      flex-wrap:wrap; 
+    }
+    
+    .nav-links a {
+      color:white; 
+      text-decoration:none; 
+      font-weight:500; 
+      transition:color 0.3s;
+      }
+      
+    .nav-links a:hover { 
+      color:#a0d8ff;
+      }
+      
+    .menu-toggle {
+      display:none; 
+      font-size:1.8rem; 
+      cursor:pointer;
+      }
+      
+    main { 
+      padding:2rem 0;
+      }
+      
+    section {
+      margin-bottom: 4rem;
+      }
+      
+    h1, h2, h3 {
+      color:var(--primary); 
+      margin-bottom:1rem;
+      }
+      
+    .hero {
+      background:linear-gradient(rgba(0,51,102,0.7),rgba(0,51,102,0.7)), url('https://media.cnn.com/api/v1/images/stellar/prod/president-jackson-next-to-the-verdis-flag-on-protocll-3.jpg?c=16x9&q=w_800,c_fill') center/cover;
+      color:white; 
+      text-align: center; 
+      padding: 6rem 1rem;
+      }
+      
+    .card {
+      background:white; 
+      border-radius:8px; 
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1); 
+      padding:2rem; 
+      margin-bottom: 2rem;
+      }
+      
+    .grid {
+      display:grid; 
+      grid-template-columns:1fr; 
+      gap:2rem; 
+    }
+    
+    @media (min-width:768px) {.grid {
+      grid-template-columns:repeat(2,1fr);
+      } }
+      
+    .btn {
+      display:inline-block; 
+      background:var(--primary-light); 
+      color:white; 
+      padding:0.8rem 1.6rem; 
+      border-radius:6px; 
+      text-decoration:none; 
+      font-weight:500; 
+      transition:background 0.3s;
+      }
+      
+    .btn:hover {
+      background:var(--primary);
+      }
+      
+    footer {
+      background:var(--primary); 
+      color:white; 
+      text-align: center; 
+      padding: 2rem 1rem; 
+      margin-top: 3rem;
+      }
+
+    .page-content {
+      display:none;
+      }
+      
+    .page-content.active {
+      display:block; 
+    }
+
+    /* Form Styles */
+    form {
+      max-width:700px; 
+      margin:0 auto;
+      }
+      
+    label {
+      display:block; 
+      margin:1rem 0 0.4rem;
+      font-weight:500; 
+      color:var(--primary); 
+      }
+      
+    input, select, textarea {
+      width:100%; 
+      padding:0.8rem; 
+      border:1px solid #ccc; 
+      border-radius:6px; 
+      font-size:1rem;
+      }
+      
+    input:focus, select:focus, textarea:focus {
+      border-color:var(--primary-light); 
+      outline: none;
+      }
+      
+    .form-group {
+      margin-bottom:1.2rem;
+      }
+      
+    .radio-group {
+      display:flex;
+      gap:2rem;
+      flex-wrap: wrap;
+      margin:0.5rem 0;
+      }
+      
+    .checkbox { 
+      display:flex;
+      align-items:center; 
+      gap:0.8rem;
+      }
+      
+    .file-upload {
+      padding:0.5rem;
+      background:#f0f0f0; 
+      border-radius:6px;
+      }
+      
+    .disclaimer {
+      background:#fff3cd; 
+      border:1px solid #ffeeba;
+      padding:1rem; 
+      border-radius:6px;
+      margin:1.5rem 0; 
+      font-size:0.95rem;
+      }
+      
+    #form-message { 
+      margin-top:1.5rem; 
+      padding:1rem; 
+      border-radius:6px;
+      display:none;
+      }
+      
+    #form-message.success { 
+      background:#d4edda;
+      color:#155724; 
+      display:block;
+      }
+
+    img {
+      max-width:100%; 
+      height:auto; 
+      border-radius:8px;
+      margin:1rem 0;
+      }
+
+    @media (max-width:768px) {
+      .nav-links {
+        position:absolute; top:100%;
+        left:0;
+        right:0;
+        background:var(--primary);
+        flex-direction:column; 
+        padding:1rem;
+        display:none; 
+        gap:1rem; }
+        
+      .nav-links.active {
+        display:flex;
+        }
+        
+      .menu-toggle {
+        display:block;
+        }
+    }
+    
+    
+  </style>
+</head>
+<body>
+  
+  <header>
+    <div class="container">
+      <nav>
+        <div class="logo">Free Republic of Verdis</div>
+        <ul class="nav-links">
+          <li><a href="index.html" data-page="home">Home</a></li>
+          <li><a href="partners.html" data-page="partners">Partners</a></li>
+          <li><a href="composition.html" data-page="composition">Composition</a></li>
+          <li><a href="eapplyportal.html" data-page="e-resident application">e-Resident Application</a></li>
+          <li><a href="citizenship.html" data-page="citizenship">Citizenship</a></li>
+
+          <li><a href="investverdis.html" data-page="investinverdis">Invest In Verdis</a></li>
+
+          <li><a href="basiclaw.html" data-page="basiclaw">Basic Law</a></li>
+
+          <li><a href="inhabitverdis.html" data-page="inhabitverdis">Inhabit Verdis</a></li>
+        </ul>
+        <div class="menu-toggle">&#9776;</div>
+      </nav>
+    </div>
+  </header>
+  
+<h1>Inhabit Verdis</h1>
+
+<h2>Are you ready for a challenge?</h2>
+
+<h2>IMPORTANT</h2>
+
+<p>As a result of the actions committed by Croatian authorities in Verdis on the 12 October 2023, this page is now outdated. Please refer to the <a href="standwithverdis.html">#StandWithVerdis</a> website for more information.</p>
+
+<p>Verdis intends to bring permanent inhabitants in to the country before the end of 2024. Inhabitants will consist of 10-12 volunteers with the skills of defence, building, survival, land clearance and medical looking forward to the long-term benefits of Verdis once it has become a fully developed state.</p>
+
+<p>This step is vital for Verdis and will allow the state to progress heavily in nationbuilding by finally having permanent inhabitants on the territory assisting with ground clearance, protection and temporary infrastructure. We are actively searching for inhabitants and invite anyone with the appropriate skills to contact us.</p>
+
+<p><strong>We are actively seeking individuals who possess a passion for utilizing their skills in community building and off-grid systems. As Verdis moves towards becoming a fully developed state, these skills are of paramount importance in shaping a sustainable and thriving society.</strong></p>
+
+<h5><strong>Benefits of living in Verdis</strong></h5>
+
+<ul>
+  <li>As one of the first inhabitants, you will be fast-tracked for citizenship which will allow you to live in Verdis permanently without a visa. This will also be beneficial long-term as we progress in relations with other sovereign states.</li>
+  <li>You will help develop an ethical country dedicated to humanitarian work.</li>
+  <li>You will participate in constructing an energy self-sustaining community while gaining valuable insights into living in an off-grid and remote location.</li>
+  <li>You will live with a like-minded community of fellow Verdisian citizens</li>
+  <li>Potential job opportunities in upcoming Verdisian industries.</li>
+</ul>
+
+<h5><strong>Important factors to be aware of</strong></h5>
+
+<ul>
+  <li>You are responsible for your own health provisions in the Free Republic of Verdis. You will not receive any state support if you are injured.</li>
+  <li>People cannot visit Verdis without being a citizen or receiving a visa. Verdis plans to be open for tourism once enough land clearance and development progress has been made.</li>
+  <li>Verdis’ justice system will be in force under the Verdisian Government’s basic laws.</li>
+  <li>You will be asked to sign an NDA and give consent to a background check.</li>
+  <li>You will be asked to read and sign a contract including a liability waiver prior to inhabiting Verdis.</li>
+  <li><strong>Verdis will not be responsible for any visa or travel issues based on your resident country. You must be able to transit through Croatia or Serbia without issue.</strong></li>
+</ul>
+
+<h4>Looking to volunteer as an inhabitant? Contact us at <a href="mailto:freerepublicofverdis.gov.org@gmail.com">gov@vrdgov.org</a></h4>
+
+<p><strong>If you are not interested in becoming an inhabitant of Verdis but want to support the project, all donations are greatly appreciated and can be made by clicking here .</strong></p>
+
+<h2>Information for investors</h2>
+
+<h5><strong>Benefits of investing</strong></h5>
+
+<ul>
+  <li>You may be granted citizenship by investment.</li>
+  <li>You or your brand will be featured in any associated media.</li>
+  <li>You are backing a project that is focused on ethics and sustainability.</li>
+  <li>Business registration within Verdis will become available.</li>
+  <li>A portion of land will be reserved for your business development in Verdis.</li>
+</ul>
+
+<h5><strong>Project requirements</strong></h5>
+
+<p>To bring this goal to life, we require investments allowing us to acquire the important items such as the following listed below.</p>
+
+<ul>
+  <li><strong>Accommodation facilities</strong></li>
+  <li><strong>Sanitation and cooking facilities</strong></li>
+  <li><strong>Essential infrastructure (building and utilities)</strong></li>
+  <li><strong>Satellite internet connection</strong></li>
+  <li><strong>Transportation costs</strong></li>
+  <li><strong>Construction tools / land clearance equipment</strong></li>
+</ul>
+
+<h4>Interested in investing? Contact us at <a href="mailto:freerepublicofverdis.gov.org@gmail.com">gov@vrdgov.org</a> for more information.</h4>
+
+<hr />
+
+</body>
+</html>

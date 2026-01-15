@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  
+  <title>e-Residency - Free Republic of Verdis</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      max-width: 1600px;
+      margin: 0 auto;
+      padding: 0px 0px;
+      background: #f9f9f9;
+    }
+    h1, h2, h3, h4 {
+      color: #1a3c5e;
+    }
+    h1 {
+      text-align: center;
+      border-bottom: 2px solid #ddd;
+      padding-bottom: 25px;
+      margin-bottom: 30px;
+      background:#;
+    }
+    .stats {
+      display: flex;
+      justify-content: center;
+      margin: 30px 0;
+      background: #f0f8ff;
+      padding: 20px;
+      border-radius: 8px;
+    }
+    .stat-item {
+      text-align: center;
+      margin: 0 40px;
+    }
+    .number {
+      font-size: 3.2rem;
+      font-weight: bold;
+      color: #2c7be5;
+      display: block;
+    }
+    .label {
+      font-size: 1.1rem;
+      color: #555;
+    }
+    .pricing {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      justify-content: center;
+      margin: 40px 0;
+    }
+    .plan {
+      background: white;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      padding: 25px;
+      width: 100%;
+      max-width: 380px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+      transition: transform 0.2s;
+    }
+    .plan:hover {
+      transform: translateY(-5px);
+    }
+    .plan h4 {
+      margin-top: 0;
+      color: #1a3c5e;
+      font-size: 1.6rem;
+    }
+    .price {
+      font-size: 1.8rem;
+      font-weight: bold;
+      color: #2c7be5;
+      margin: 10px 0;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 15px 0;
+    }
+    .btn {
+      display: inline-block;
+      background: #2c7be5;
+      color: white;
+      padding: 12px 28px;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+      margin-top: 20px;
+      transition: background 0.2s;
+    }
+    .btn:hover {
+      background: #1a5bb5;
+    }
+    .note {
+      color: #d32f2f;
+      font-weight: bold;
+      margin: 15px 0;
+    }
+    
+      :root {
+      --primary: #003366;
+      --primary-light: #0066cc;
+      --light: #f8f9fa;
+      --dark: #222;
+      --gray: #555;
+      --success: #28a745;
+    }
+
+    * { 
+      margin:0; padding:0; 
+      box-sizing:border-box; 
+      
+    }
+    body {
+      font-family:'Roboto',sans-serif;
+      line-height:1.6; 
+      color:var(--dark); 
+      background:var(--light); 
+      }
+      
+    header { 
+      background:var(--primary); 
+      color:white; padding:1rem; 
+      position:sticky; 
+      top:0; z-index:1000; 
+      box-shadow:0 2px 10px rgba(0,0,0,0.2);
+      }
+      
+    .container {
+      max-width:1200px; 
+      margin:0 auto; 
+      padding:0 1.5rem; 
+    }
+    
+    nav {
+      display:flex; 
+      justify-content:space-between; 
+      align-items:center; 
+      flex-wrap:wrap; 
+    }
+    
+    .logo {
+      font-size:1.6rem; 
+      font-weight:700; 
+    }
+    
+    .nav-links { 
+      display:flex; 
+      gap:1.2rem; 
+      list-style:none; 
+      flex-wrap:wrap; 
+    }
+    
+    .nav-links a {
+      color:white; 
+      text-decoration:none; 
+      font-weight:500; 
+      transition:color 0.3s;
+      }
+      
+    .nav-links a:hover { 
+      color:#a0d8ff;
+      }
+      
+    .menu-toggle {
+      display:none; 
+      font-size:1.8rem; 
+      cursor:pointer;
+      }
+      
+    main { 
+      padding:2rem 0;
+      }
+      
+    section {
+      margin-bottom: 4rem;
+      }
+      
+    h1, h2, h3 {
+      color:var(--primary); 
+      margin-bottom:1rem;
+      }
+      
+    .hero {
+      background:linear-gradient(rgba(0,51,102,0.7),rgba(0,51,102,0.7)), url('https://media.cnn.com/api/v1/images/stellar/prod/president-jackson-next-to-the-verdis-flag-on-protocll-3.jpg?c=16x9&q=w_800,c_fill') center/cover;
+      color:white; 
+      text-align: center; 
+      padding: 6rem 1rem;
+      }
+      
+    .card {
+      background:white; 
+      border-radius:8px; 
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1); 
+      padding:2rem; 
+      margin-bottom: 2rem;
+      }
+      
+    .grid {
+      display:grid; 
+      grid-template-columns:1fr; 
+      gap:2rem; 
+    }
+    
+    @media (min-width:768px) {.grid {
+      grid-template-columns:repeat(2,1fr);
+      } }
+      
+    .btn {
+      display:inline-block; 
+      background:var(--primary-light); 
+      color:white; 
+      padding:0.8rem 1.6rem; 
+      border-radius:6px; 
+      text-decoration:none; 
+      font-weight:500; 
+      transition:background 0.3s;
+      }
+      
+    .btn:hover {
+      background:var(--primary);
+      }
+      
+    footer {
+      background:var(--primary); 
+      color:white; 
+      text-align: center; 
+      padding: 2rem 1rem; 
+      margin-top: 3rem;
+      }
+
+    .page-content {
+      display:none;
+      }
+      
+    .page-content.active {
+      display:block; 
+    }
+
+    /* Form Styles */
+    form {
+      max-width:700px; 
+      margin:0 auto;
+      }
+      
+    label {
+      display:block; 
+      margin:1rem 0 0.4rem;
+      font-weight:500; 
+      color:var(--primary); 
+      }
+      
+    input, select, textarea {
+      width:100%; 
+      padding:0.8rem; 
+      border:1px solid #ccc; 
+      border-radius:6px; 
+      font-size:1rem;
+      }
+      
+    input:focus, select:focus, textarea:focus {
+      border-color:var(--primary-light); 
+      outline: none;
+      }
+      
+    .form-group {
+      margin-bottom:1.2rem;
+      }
+      
+    .radio-group {
+      display:flex;
+      gap:2rem;
+      flex-wrap: wrap;
+      margin:0.5rem 0;
+      }
+      
+    .checkbox { 
+      display:flex;
+      align-items:center; 
+      gap:0.8rem;
+      }
+      
+    .file-upload {
+      padding:0.5rem;
+      background:#f0f0f0; 
+      border-radius:6px;
+      }
+      
+    .disclaimer {
+      background:#fff3cd; 
+      border:1px solid #ffeeba;
+      padding:1rem; 
+      border-radius:6px;
+      margin:1.5rem 0; 
+      font-size:0.95rem;
+      }
+      
+    #form-message { 
+      margin-top:1.5rem; 
+      padding:1rem; 
+      border-radius:6px;
+      display:none;
+      }
+      
+    #form-message.success { 
+      background:#d4edda;
+      color:#155724; 
+      display:block;
+      }
+
+    img {
+      max-width:100%; 
+      height:auto; 
+      border-radius:8px;
+      margin:1rem 0;
+      }
+
+    @media (max-width:768px) {
+      .nav-links {
+        position:absolute; top:100%;
+        left:0;
+        right:0;
+        background:var(--primary);
+        flex-direction:column; 
+        padding:1rem;
+        display:none; 
+        gap:1rem; }
+        
+      .nav-links.active {
+        display:flex;
+        }
+        
+      .menu-toggle {
+        display:block;
+        }
+    }
+    
+  </style>
+</head>
+<body>
+
+<header>
+    <div class="container">
+      <nav>
+        <div class="logo">Free Republic of Verdis</div>
+        <ul class="nav-links">
+          <li><a href="index.html" data-page="home">Home</a></li>
+          <li><a href="partners.html" data-page="partners">Partners</a></li>
+          <li><a href="composition.html" data-page="composition">Composition</a></li>
+          <li><a href="eapplyportal.html" data-page="e-resident application">e-Resident Application</a></li>
+          <li><a href="citizenship.html" data-page="citizenship">Citizenship</a></li>
+          <li><a href="investverdis.html" data-page="investinverdis">Invest In Verdis</a></li>
+          <li><a href="basiclaw.html" data-page="basiclaw">Basic Law</a></li>
+          <li><a href="inhabitverdis.html" data-page="inhabitverdis">Inhabit Verdis</a></li>
+        </ul>
+        <div class="menu-toggle">&#9776;</div>
+      </nav>
+    </div>
+  </header>
+  
+  <h1>e-Residency</h1>
+
+  <h2>What is e-Residency?</h2>
+  <p>Verdis offers e-Residency, a service that provides the ability for you to easily register and manage a business, begin your pathway to citizenship, interact with a community of incoming citizens and business owners, receive an e-Resident card allowing you to attend specific Verdisian events online and in-person for free, and many other features.</p>
+  
+  <p>As Verdis is a young and newly founded country, your proposals, businesses and contributions can bring forward many potentials as the country continues to progress and grow.</p>
+  
+  <p>If you are a citizen, you are also automatically an e-Resident and can register on the e-Resident portal.</p>
+
+  <div class="stats">
+    <div class="stat-item">
+      <span class="number">2,000+</span>
+      <span class="label">e-Residents</span>
+    </div>
+  </div>
+
+  <h2>Benefits of e-Residency</h2>
+  <p>These are just some of the benefits that e-Resident’s have access to.</p>
+
+  <h3>Pathway to citizenship</h3>
+  <p>After 11 months of e-Residency, you may be eligible to apply for citizenship. More information about this pathway is located further down this page.</p>
+  <p class="note">(e-Resident Premium only)</p>
+
+  <h3>Community</h3>
+  <p>You will have access to the e-Residency forums, which allows you to chat with other like-minded e-Residents, and citizens.</p>
+
+  
+    <div class="plan">
+      <h4>e-Resident Basic</h4>
+      <p class="price">€500 / year</p>
+      <p>Basic is our cheapest e-Resident plan available. It is great plan for people who are not interested in citizenship but want access to services such as discounted hosting to help with your business or portfolio.</p>
+      <ul>
+        <li>e-Resident ID Card (basic plan)</li>
+        <li>Discounted services</li>
+        <li>Business registration</li>
+        <li>e-Resident forums</li>
+        <li>Free .vs.land domain</li>
+      
+      </ul>
+      <a href="eapplyforum.html" class="btn" target="_blank">Apply now + further information</a>
+    </div>
+
+    <div class="plan">
+      <h4>e-Resident Plus</h4>
+      <p class="price">€2,000 / year</p>
+      <p>Plus is our higher e-Resident plan available. With Plus, you get some intresting features that come with Basic.</p>
+      <ul>
+        <li>e-Resident ID Card (plus plan)</li>
+        <li>e-Resident Document Booklet (fees apply)</li>
+        <li>Discounted services</li>
+        <li>Free.vs.land domain</li>
+        <li>Free access to in-person e-Resident events</li>
+        <li>e-Resident Telegram access</li>
+        <li>Early access to any upcoming features</li>
+        <li>All e-Resident Basic benefits</li>
+      </ul>
+      <a href="eapplyforum.html" class="btn" target="_blank">Apply now + further information</a>
+    </div>
+  </div>
+
+    <div class="plan">
+      <h4>e-Resident Premium</h4>
+      <p class="price">€10,000 / year</p>
+      <p>Premium is our highest and exclusive e-Resident plan available. With Premium, you get all available intresting features that come with Basic and Plus, And you also get access to the ‘citizenship by e-Residency’ pathway.</p>
+      <ul>
+        <li>e-Resident ID Card (premium plan)</li>
+        <li>e-Resident Document Booklet (no fees apply)</li>
+        <li>Discounted services</li>
+        <li>Free.vs.land & vrd.vs.land domain</li>
+        <li>Free access to in-person e-Resident events</li>
+        <li>Citizenship by e-Residency pathway</li>
+        <li>e-Resident Telegram access</li>
+        <li>Early access to any upcoming features</li>
+        <li>All e-Resident Basic benefits</li>
+        <li>Tax-free living for 6 months</li>
+      </ul>
+      <a href="eapplyforum.html" class="btn" target="_blank">Apply now + further information</a>
+    </div>
+    </div>
+  
+
+  <h2>Pathway to citizenship by e-Residency</h2>
+  <p class="note">E-RESIDENT PREMIUM ONLY</p>
+  <p>e-Residents premium applicants are eligible to apply for Verdisian citizenship once they have fulfilled the standards below. Applicants will be charged a one-time processing fee of €300. It must be noted that you can still be declined after paying the processing fee, and you will not be refunded.</p>
+
+  <p>If you are unsure on whether you might be eligible for citizenship or not, please contact <a href="mailto:freerepublicofverdis.gov.org@gmail.com">citizenship@vrdgov.org</a> and your history with the country will be reviewed by an official. You will not be subject to a fee for this review.</p>
+
+  <p>In rare circumstances, you may not have to pay the processing fee at all, or you can be fast-tracked depending on your contributions or Verdis’ increasing demand for people who are seen as extremely beneficial to the country’s development.</p>
+
+  <h3>You must achieve the following before applying for citizenship through e-Residency:</h3>
+  <ul>
+    <li>Have proof of at least 2 Verdisian citizens willing to vouch for you in your application or complete a DBS check in the country you reside in.</li>
+    <li>You have been active in the forums throughout the year.</li>
+    <li>You must have been an e-Resident for at least 11 months.</li>
+    <li>You must be willing to relocate to Verdis in the future.</li>
+  </ul>
+
+  <h2>Business benefits</h2>
+  <p>As an e-Resident, you can apply to register a digital Verdisian business. You will obtain access to the (any-name).vs.land domain and receive free website hosting for up to a year, which you then have to either pay a monthly fee for, or use a hosting company.</p>
+  
+  <p class="note">(Business applications are temporarily closed, although you can still register and use a .vs.land domain, and reserve a business name before applications reopen)</p>
+  
+  <p>Domain registration is managed by VerdisHost, a state-owned entity.</p>
+
+  <h2>Frequently asked questions</h2>
+  <p><strong>Do e-Residents need a visa to enter Verdis?</strong><br>No. As an e-Resident, you are only entitled to use the services listed on the e-Residency website. You are not a citizen and therefore still subject to certain visa requirements depending on your nationality. If you complete the 11 month e-Resident Plus pathway to citizenship, you have the right of abode in Verdis.</p>
+
+  <p><strong>How much does e-Residency cost?</strong><br>Foreign nationals can purchase e-Residency for €500, €2,000 or €10,000 per annum depending on the plan. Citizen’s are exempt from having to pay the fee to access the e-Residency scheme. This does not include fee’s for running a business. You can pay this fee on the e-Residency portal on the “Make a Payment” page.</p>
+
+  <p>We accept all major payment processors including Visa, Mastercard and American Express. Specifically for the e-Resident program, we also accept a number of cryptocurrencies including $SOL, $USDC and $VERDIS</p>
+
+  <!-- You can add more FAQ items if needed -->
+
+  <h2>Information for when you apply</h2>
+  <p><strong>Some of the questions you’ll be asked in your e-Resident application:</strong></p>
+  <ul>
+    <li>Your Full Name</li>
+    <li>Your Address</li>
+    <li>Date of Birth</li>
+    <li>Country / Region of Birth</li>
+    <li>Nationality</li>
+    <li>Security Questions (e.g. Have you ever possessed and lost Verdisian e-residency or citizenship?)</li>
+    <li>If your application is suspicious, you might be asked to further prove your identity.</li>
+  </ul>
+
+  <p><strong>Application Fee for e-Resident Basic:</strong> €500 EUR (yearly) <strong>Application Fee for e-Resident Plus:</strong> €2,000 EUR (yearly) <strong>Application Fee for e-Resident Premium</strong> €10,000 EUR (yearly)</p>
+
+  <p>If you have any further questions before applying, please contact <a href="mailto:freerepublicofverdis.gov.org@gmail.com">citizenship@vrdgov.org</a></p>
+
+  <a href="eapplyforum.html" class="btn" target="_blank" style="display:block; text-align:center; font-size:1.3rem; padding:18px 40px;">
+    Apply now + further information
+  </a>
+
+</body>
+</html>
